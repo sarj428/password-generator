@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #1e293b;
+    width: 550px;
+    padding: 60px;
+}
+
+h1 {
+    color: white;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+h1 span {
+    color: #22c55e;
+}
+
+p {
+    color: #cbd5e1;
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+#generate-btn {
+    margin-top: 50px;
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#generate-btn:hover {
+    background-color: #059669;
+}
+
+.divider {
+    margin: 40px 0;
+    height: 1px;
+    background-color: #334155;
+}
+
+.password-container {
+    display: flex;
+    gap: 20px;
+}
+
+.password-box {
+    flex: 1;
+    height: 45px;
+    background-color: #273549;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #55f991;
+    font-size: 16px;
+    overflow: hidden;
+    padding: 0 10px;
+}
